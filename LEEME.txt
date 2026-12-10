@@ -1,0 +1,4 @@
+Requiere JDK 17+, Maven y PowerShell. Desde esta carpeta:
+$env:GOTY_ADMIN_PASSWORD = Read-Host "Clave temporal para admin"
+mvn spring-boot:run
+Mantenga esta terminal abierta. El archivo gotyshop.db aparece en esta carpeta.
