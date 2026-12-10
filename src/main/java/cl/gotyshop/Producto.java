@@ -3,6 +3,7 @@ import jakarta.persistence.*;
 import jakarta.validation.constraints.*;
 import lombok.*;
 @Entity @Getter @Setter @NoArgsConstructor
+    //Comando general
 public class Producto {
     @Id @GeneratedValue(strategy=GenerationType.IDENTITY)
     private Long id;
